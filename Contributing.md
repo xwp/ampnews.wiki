@@ -1,3 +1,3 @@
-Thanks for taking the time to contribute!
+Thanks for taking the time to contribute 🎉 
 
-Kindly refer to the [contributing guideline here](https://github.com/xwp/wp-amp-theme/blob/develop/CONTRIBUTING.md).
+To get started, kindly refer to the [contributing guideline here](https://github.com/xwp/wp-amp-theme/blob/develop/CONTRIBUTING.md).
