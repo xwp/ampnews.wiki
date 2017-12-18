@@ -1,6 +1,0 @@
-* [Home](https://github.com/xwp/wp-amp-theme/wiki)
-* [Contributing](https://github.com/xwp/wp-amp-theme/wiki/Contributing)
-    * [Local Development Setup](https://github.com/xwp/wp-amp-theme/wiki/Contributing-Quick-Start#local-development-setup)
-    * [Branching Strategy](https://github.com/xwp/wp-amp-theme/wiki/Contributing-Quick-Start#branching-strategy)
-    * [Code Standards](https://github.com/xwp/wp-amp-theme/wiki/Contributing-Quick-Start#code-standards)
-    * [Integration Tests](https://github.com/xwp/wp-amp-theme/wiki/Contributing-Quick-Start#integration-tests)
