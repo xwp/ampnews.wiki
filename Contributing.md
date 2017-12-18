@@ -1,4 +1,4 @@
-## Local development setup
+## Local Development Setup
 
 You may use your prefered local development environment for this project. Below are the steps to setup the AMP theme in your WP local install:
 
